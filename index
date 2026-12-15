@@ -1,0 +1,433 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+<title>Văn Tuấn - Website share menu Crack No Key</title>
+<style>
+  * {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    -webkit-tap-highlight-color: transparent;
+  }
+
+  /* Hiệu ứng chuyển động 7 màu RGB & nhấp nháy */
+  @keyframes rgbFlow {
+    0% { background-position: 0% 50%; }
+    50% { background-position: 100% 50%; }
+    100% { background-position: 0% 50%; }
+  }
+
+  @keyframes rgbGlowPulse {
+    0%   { box-shadow: 0 0 18px #ff004c; border-color: #ff004c; }
+    16%  { box-shadow: 0 0 26px #ff7b00; border-color: #ff7b00; }
+    33%  { box-shadow: 0 0 18px #ffee00; border-color: #ffee00; }
+    50%  { box-shadow: 0 0 26px #00ff66; border-color: #00ff66; }
+    66%  { box-shadow: 0 0 18px #00d9ff; border-color: #00d9ff; }
+    83%  { box-shadow: 0 0 26px #8c00ff; border-color: #8c00ff; }
+    100% { box-shadow: 0 0 18px #ff004c; border-color: #ff004c; }
+  }
+
+  @keyframes rgbTextBlink {
+    0%   { color: #ff004c; text-shadow: 0 0 10px rgba(255,0,76,0.7); }
+    16%  { color: #ff8800; text-shadow: 0 0 14px rgba(255,136,0,0.7); }
+    33%  { color: #ffee00; text-shadow: 0 0 10px rgba(255,238,0,0.7); }
+    50%  { color: #00ff73; text-shadow: 0 0 14px rgba(0,255,115,0.7); }
+    66%  { color: #00e1ff; text-shadow: 0 0 10px rgba(0,225,255,0.7); }
+    83%  { color: #b700ff; text-shadow: 0 0 14px rgba(183,0,255,0.7); }
+    100% { color: #ff004c; text-shadow: 0 0 10px rgba(255,0,76,0.7); }
+  }
+
+  body {
+    background-color: #070a13;
+    color: #ffffff;
+    display: flex;
+    justify-content: center;
+    min-height: 100vh;
+  }
+
+  body.light {
+    background-color: #f1f5f9;
+    color: #0f172a;
+  }
+
+  .app {
+    width: 100%;
+    max-width: 430px;
+    min-height: 100vh;
+    background: radial-gradient(circle at 50% 0%, #151e38 0%, #0b0f1d 55%, #080b16 100%);
+    padding: 18px 16px 50px;
+  }
+
+  body.light .app { background: #f8fafc; }
+
+  .top-bar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 24px;
+  }
+
+  .circle-btn {
+    width: 44px;
+    height: 44px;
+    border-radius: 14px;
+    background: rgba(255, 255, 255, 0.06);
+    border: 1.5px solid #00e1ff;
+    color: inherit;
+    font-size: 18px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    animation: rgbGlowPulse 2.5s linear infinite;
+  }
+
+  .profile {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    margin-bottom: 30px;
+  }
+
+  /* Vòng tròn 7 màu tự đổi + nháy sáng */
+  .avatar-ring {
+    width: 124px;
+    height: 124px;
+    border-radius: 50%;
+    padding: 4px;
+    background: linear-gradient(90deg, #ff004c, #ff8800, #ffee00, #00ff73, #00e1ff, #8c00ff, #ff004c);
+    background-size: 300% 300%;
+    animation: rgbFlow 2s linear infinite, rgbGlowPulse 2s linear infinite;
+    margin-bottom: 18px;
+  }
+
+  .avatar-img {
+    width: 100%;
+    height: 100%;
+    border-radius: 50%;
+    background: #ffffff;
+    object-fit: cover;
+    display: block;
+  }
+
+  .sub-text {
+    font-size: 14px;
+    color: #94a3b8;
+    margin-bottom: 6px;
+  }
+
+  .name-row {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    margin-bottom: 8px;
+  }
+
+  .name-row h1 {
+    font-size: 28px;
+    font-weight: 900;
+    animation: rgbTextBlink 2.5s linear infinite;
+  }
+
+  .tick {
+    width: 22px;
+    height: 22px;
+    border-radius: 50%;
+    background: linear-gradient(45deg, #ff004c, #00e1ff, #00ff73);
+    background-size: 200% 200%;
+    animation: rgbFlow 1.5s linear infinite;
+    color: #ffffff;
+    font-size: 12px;
+    font-weight: 900;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border: 2px solid #ffffff;
+  }
+
+  .bio {
+    font-size: 15px;
+    font-weight: 700;
+    color: #cbd5e1;
+    margin-bottom: 20px;
+  }
+
+  body.light .bio { color: #475569; }
+  .bio span {
+    font-weight: 900;
+    animation: rgbTextBlink 2s linear infinite;
+  }
+
+  .socials {
+    display: flex;
+    gap: 14px;
+  }
+
+  .social-link {
+    width: 50px;
+    height: 50px;
+    border-radius: 16px;
+    background: rgba(255, 255, 255, 0.06);
+    border: 1.5px solid #00e1ff;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-decoration: none;
+    font-size: 20px;
+    animation: rgbGlowPulse 2.2s linear infinite;
+  }
+
+  /* Thẻ Game viền 7 màu nhấp nháy */
+  .card {
+    background: #131829;
+    border-radius: 26px;
+    border: 2px solid #00e1ff;
+    overflow: hidden;
+    margin-bottom: 22px;
+    animation: rgbGlowPulse 3s linear infinite;
+  }
+
+  body.light .card { background: #ffffff; }
+
+  .banner-box {
+    height: 160px;
+    background: linear-gradient(135deg, #1e293b, #312e81);
+    position: relative;
+  }
+
+  .banner-box img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+  }
+
+  .ios-badge {
+    position: absolute;
+    right: 12px;
+    bottom: 14px;
+    background: rgba(15, 23, 42, 0.85);
+    backdrop-filter: blur(6px);
+    border: 1.5px solid #00e1ff;
+    color: #ffffff;
+    padding: 5px 12px;
+    border-radius: 12px;
+    font-size: 12px;
+    font-weight: 800;
+    animation: rgbGlowPulse 2s linear infinite;
+  }
+
+  .card-content {
+    padding: 14px 16px 18px;
+  }
+
+  .app-row {
+    display: flex;
+    align-items: flex-end;
+    gap: 12px;
+    margin-top: -46px;
+    margin-bottom: 16px;
+    position: relative;
+    z-index: 2;
+  }
+
+  .app-icon {
+    width: 78px;
+    height: 78px;
+    border-radius: 20px;
+    background: #1e293b;
+    border: 3px solid #00e1ff;
+    object-fit: cover;
+    flex-shrink: 0;
+    animation: rgbGlowPulse 2.2s linear infinite;
+  }
+
+  .app-title {
+    font-size: 15px;
+    font-weight: 900;
+    margin-bottom: 3px;
+    animation: rgbTextBlink 3s linear infinite;
+  }
+
+  .app-date {
+    font-size: 12px;
+    color: #94a3b8;
+    font-style: italic;
+  }
+
+  /* Nút Tải Xuống 7 màu tự đổi + nhấp nháy */
+  .download-btn {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    width: 100%;
+    padding: 13px;
+    border-radius: 16px;
+    background: linear-gradient(90deg, #ff004c, #ff8800, #ffee00, #00ff73, #00e1ff, #8c00ff, #ff004c);
+    background-size: 300% 300%;
+    color: #ffffff;
+    font-size: 15px;
+    font-weight: 900;
+    text-decoration: none;
+    text-shadow: 0 1px 4px rgba(0,0,0,0.6);
+    animation: rgbFlow 2s linear infinite, rgbGlowPulse 2s linear infinite;
+  }
+
+  .download-btn:active {
+    transform: scale(0.97);
+  }
+</style>
+</head>
+<body>
+
+<div class="app">
+  <div class="top-bar">
+    <button class="circle-btn" onclick="alert('VĂN TUẤN GAY!')">🔔</button>
+    <button class="circle-btn" onclick="document.body.classList.toggle('light')">🌙</button>
+  </div>
+
+  <!-- ================= KHU VỰC VÒNG TRÒN ================= -->
+  <div class="profile">
+    <div class="avatar-ring">
+      <img class="avatar-img" src="https://i.postimg.cc/d0SxFYgS/images.jpg">
+    </div>
+    <div class="sub-text">Website share menu Crack No Key</div>
+    <div class="name-row">
+      <h1>Văn Tuấn</h1>
+      <div class="tick">✓</div>
+    </div>
+    <div class="bio">and I'm a <span>Cracker and Developer</span></div>
+    <div class="socials">
+      <a class="social-link" href="https://t.me/hackgamefreek" target="_blank">✈️</a>
+      <a class="social-link" href="https://youtube.com/@hackonlinegamelo?si=RAM1aLcyH2V1lmrV" target="_blank">▶️</a>
+    </div>
+  </div>
+
+  <!-- ================= THẺ GAME 1 ================= -->
+  <div class="card">
+    <div class="banner-box">
+      <img src="https://i.postimg.cc/Mpfc5bq1/IMG-20261215-115420-105.jpg">
+      <div class="adr-badge">📱 adr</div>
+    </div>
+    <div class="card-content">
+      <div class="app-row">
+        <img class="app-icon" src="https://i.postimg.cc/hv4z1ktJ/IMG-20261215-115306-007.jpg">
+        <div>
+          <div class="app-title">HACK MAP LIÊN QUÂN ADR</div>
+          <div class="app-date">Cập Nhật Ngày 15-12-2026</div>
+        </div>
+      </div>
+      <a class="download-btn" href="https://www.mediafire.com/file/5jka0mczofvbdmj/Trash.apk/file" target="_blank">⬇ Tải Xuống</a>
+    </div>
+  </div>
+
+  <!-- ================= THẺ GAME 2 ================= -->
+  <div class="card">
+    <div class="banner-box">
+      <img src="https://i.postimg.cc/B6f432Wt/IMG-20261215-122216-937.jpg">
+      <div class="ios-badge">📱 adr</div>
+    </div>
+    <div class="card-content">
+      <div class="app-row">
+        <img class="app-icon" src="https://i.postimg.cc/3wmQtWyh/images-(1).jpg">
+        <div>
+          <div class="app-title">TFT adr</div>
+          <div class="app-date">Cập Nhật Ngày 15-12-2026</div>
+        </div>
+      </div>
+      <a class="download-btn" href="https://www.mediafire.com/file/7qskbcr79sb80aj/TFTAuto-Set19-v63-NoRoot.apk/file" target="_blank">⬇ Tải Xuống</a>
+    </div>
+  </div>
+<!-- ================= THẺ GAME MỚI ================= -->
+<div class="card">
+  <div class="banner-box">
+    <!-- DÁN LINK ẢNH BÌA VÀO src="..." -->
+    <img src="https://i.postimg.cc/25V7YBQ0/Screenshot-2026-12-15-12-36-10-68.jpg">
+    <div class="ios-badge">📱 iOS</div>
+  </div>
+  <div class="card-content">
+    <div class="app-row">
+      <!-- DÁN LINK ẢNH ICON VÀO src="..." -->
+      <img class="app-icon" src="https://i.postimg.cc/3wmQtWyh/images-(1).jpg">
+      <div>
+        <div class="app-title">TFT IOS</div>
+        <div class="app-date">Cập Nhật Ngày 15-12-2026</div>
+      </div>
+    </div>
+    <!-- DÁN LINK TẢI VÀO href="..." -->
+    <a class="download-btn" href="https://www.mediafire.com/file/51skhsdd0k6llze/ACE_TFT_IOS.ipa/file" target="_blank">⬇ Tải Xuống</a>
+  </div>
+</div>
+
+<!-- ================= THẺ GAME MỚI ================= -->
+<div class="card">
+  <div class="banner-box">
+    <!-- DÁN LINK ẢNH BÌA VÀO src="..." -->
+    <img src="https://i.postimg.cc/Dzp5b3dh/received-2760220437781253.jpg">
+    <div class="ios-badge">📱 ios</div>
+  </div>
+  <div class="card-content">
+    <div class="app-row">
+      <!-- DÁN LINK ẢNH ICON VÀO src="..." -->
+      <img class="app-icon" src="https://i.postimg.cc/hv4z1ktJ/IMG-20261215-115306-007.jpg">
+      <div>
+        <div class="app-title">HACK MAP LIÊN QUÂN IOS</div>
+        <div class="app-date">Cập Nhật Ngày 15-12-2026</div>
+      </div>
+    </div>
+    <!-- DÁN LINK TẢI VÀO href="..." -->
+    <a class="download-btn" href="https://www.mediafire.com/file/aemtnvr3n0wtutt/khr7pf-9271523e-9eb1-4bb9-81f5-77a252064bf2.ipa/file" target="_blank">⬇ Tải Xuống</a>
+  </div>
+</div>
+
+<!-- ================= THẺ GAME MỚI ================= -->
+<div class="card">
+  <div class="banner-box">
+    <!-- DÁN LINK ẢNH BÌA VÀO src="..." -->
+    <img src="https://i.postimg.cc/wvxVrbWF/IMG-20261215-130649-338.jpg">
+    <div class="ios-badge">📱 iOS</div>
+  </div>
+  <div class="card-content">
+    <div class="app-row">
+      <!-- DÁN LINK ẢNH ICON VÀO src="..." -->
+      <img class="app-icon" src="https://i.postimg.cc/76M6WwsD/images.jpg">
+      <div>
+        <div class="app-title">8ball pool</div>
+        <div class="app-date">Cập Nhật Ngày 15-12-2026</div>
+      </div>
+    </div>
+    <!-- DÁN LINK TẢI VÀO href="..." -->
+    <a class="download-btn" href="https://www.mediafire.com/file/vgeh33t2ywf9yst/8+Ball+Pool_56.35.0.ipa/file" target="_blank">⬇ Tải Xuống</a>
+  </div>
+</div>
+
+<!-- ================= THẺ GAME MỚI ================= -->
+<div class="card">
+  <div class="banner-box">
+    <!-- DÁN LINK ẢNH BÌA VÀO src="..." -->
+    <img src="https://i.postimg.cc/pVcxXmFm/IMG-20261215-131905-142.jpg">
+    <div class="ios-badge">📱 iOS</div>
+  </div>
+  <div class="card-content">
+    <div class="app-row">
+      <!-- DÁN LINK ẢNH ICON VÀO src="..." -->
+      <img class="app-icon" src"https://i.postimg.cc/hv4z1ktJ/IMG-20261215-115306-007.jpg">
+      <div>
+        <div class="app-title">HACK LIÊN QUÂN IOS 3105</div>
+        <div class="app-date">Cập Nhật Ngày 15-12-2026</div>
+      </div>
+    </div>
+    <!-- DÁN LINK TẢI VÀO href="..." -->
+    <a class="download-btn" href="https://www.mediafire.com/file/c2zjvddlqdbf659/Vi%25CC%25A3t_Va%25CC%2580ng.3105/file" target="_blank">⬇ Tải Xuống</a>
+  </div>
+</div>
+
+</div>
+
+</body>
+</html>
